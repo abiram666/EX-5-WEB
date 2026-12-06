@@ -1,0 +1,24 @@
+
+{% extends 'restaurant/base.html' %}
+
+{% block content %}
+
+<section>
+    <h2>Our Administration Team</h2>
+
+    <div class="admin-container">
+
+        {% for person in people %}
+
+        <div class="admin">
+            <img src="{{ person.photo }}" alt="{{ person.name }}">
+            <h3>{{ person.name }}</h3>
+            <p>{{ person.role }}</p>
+        </div>
+
+        {% endfor %}
+
+    </div>
+</section>
+
+{% endblock %}
